@@ -666,9 +666,6 @@ if ordered_map:
 st.markdown("Upload images")
 uploads = st.file_uploader("Images", type=["jpg","jpeg","png","webp"], accept_multiple_files=True)
 
-if not openai.api_key:
-    st.warning("Set OPENAI_API_KEY in .env or Streamlit Secrets and restart.")
-
 if uploads and rules:
     out_rows = []
     for f in uploads:
