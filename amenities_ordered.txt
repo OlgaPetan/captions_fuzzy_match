@@ -1,0 +1,152 @@
+{
+  "Category 1 (Basic)": [
+    "Air conditioning",
+    "Dryer",
+    "Essentials",
+    "Heating",
+    "Hot water",
+    "Kitchen",
+    "TV",
+    "Washer",
+    "Wifi"
+  ],
+  "Category 2 (USPs)": {
+    "Comfort & Wellness": [
+      "Hot tub",
+      "Sauna",
+      "Gym",
+      "Exercise equipment",
+      "Fireplace",
+      "Indoor fireplace",
+      "Fire pit",
+      
+    ],
+    "Convenience & Functionality": [
+      "Dedicated workspace",
+      "EV charger",
+      "Free parking on premises",
+      "Free street parking",
+      "Paid parking on premises",
+      "Paid parking off premises"
+    ],
+    "Leisure & Outdoor": [
+      "Pool",
+      "Beach access",
+      "Lake access",
+      "Waterfront",
+      "Patio or balcony",
+      "BBQ grill",
+      "Outdoor kitchen",
+      "Outdoor dining area",
+      "Resort access"
+    ],
+    "Entertainment & Experience": [
+      "Pool table",
+      "Ping pong table",
+      "Arcade games",
+      "Game console",
+      "Board games",
+      "Books and reading material",
+      "Movie theater",
+      "Sound system",
+      "Piano",
+      "Record player",
+      "Theme room",
+      "Mini golf",
+      "Climbing wall",
+      "Bowling alley",
+      "Laser tag",
+      "Hockey rink",
+      "Boat slip",
+      "Skate ramp",
+      "Life size games",
+      "Bikes",
+      "Kayak"
+    ]
+  },
+  "Category 3 (Semi-important)": {
+    "Family & Child-Focused": [
+      "Crib",
+      "High chair",
+      "Children’s books and toys",
+      "Baby bath",
+      "Baby monitor",
+      "Baby safety gates",
+      "Changing table",
+      "Pack ’n play / Travel crib",
+      "Babysitter recommendations",
+      "Children’s dinnerware"
+    ],
+    "Convenience": [
+      "Oven",
+      "Microwave",
+      "Stove",
+      "Refrigerator",
+      "Freezer",
+      "Mini fridge",
+      "Rice maker",
+      "Toaster"
+      "Dishwasher",
+      "Coffee maker",
+      "Private entrance",
+      "Luggage dropoff allowed",
+      "Long term stays allowed",
+      "Hair dryer",
+      "Iron",
+      "Safe"
+],
+      "Outdoors": [
+      "Hammock",
+      "Sun loungers",
+      "Outdoor shower",
+      "Backyard"
+      "Outdoor furniture",
+
+    ],
+      },
+
+  "Category 4 (Secondary/basic)": [
+    "Room-darkening shades"
+    "Body soap",
+    "Shampoo",
+    "Conditioner",
+    "Shower gel",
+    "Dishes and silverware",
+    "Baking sheet",
+    "Barbecue utensils",
+    "Blender",
+    "Bread maker",
+    "Coffee",
+    "Cooking basics",
+    "Dining table",
+    "Wine glasses",
+    "Trash compactor",
+    "Ethernet connection",
+    "Pocket wifi",
+    "Outlet covers",
+    "Table corner guards",
+    "Window guards",
+    "Bidet",
+    "Bathtub",
+    "Single level home",
+    "Cleaning available during stay",
+    "Kitchenette",
+    "Laundromat nearby",
+    "Carbon monoxide alarm",
+    "Smoke alarm",
+    "Fire extinguisher",
+    "First aid kit"
+  ]
+ "Mild Comfort": [
+      "Ceiling fan",
+      "Portable fans",
+      "Extra pillows and blankets",
+      "Hangers",
+      "Mosquito net",
+      "Bed linens",
+      "Drying rack for clothing",
+      "Clothing storage",
+      "Cleaning products"
+    ]
+
+}

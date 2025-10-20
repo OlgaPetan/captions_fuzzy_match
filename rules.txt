@@ -1,0 +1,82 @@
+[
+
+[
+  {
+    "priority": "foundational",
+    "reason": "Avoids misleading guests with details that cannot be confirmed.",
+    "rule": "Do not make up or fabricate any property details, features, amenities, or locations that were not provided.",
+    "type": "negative"
+  },
+  {
+    "priority": "critical",
+    "reason": "Encourages captions to be functional and meaningful for potential guests.",
+    "rule": "A good caption should add context, explain value, or help the guest picture themselves using the space.",
+    "type": "positive"
+  },
+  {
+    "priority": "critical",
+    "reason": "Keeps captions concise and easy to read.",
+    "rule": "Keep captions short, no more than 1 sentence.",
+    "type": "positive"
+  },
+  {
+    "priority": "recommended",
+    "reason": "Ensures captions highlight the main visual appeal of the picture.",
+    "rule": "Mention the main attraction from the picture and use it as a selling point.",
+    "type": "positive"
+  },
+  {
+    "priority": "recommended",
+    "reason": "Improves clarity and style by giving guests a sense of design or atmosphere.",
+    "rule": "Use style descriptors (e.g., 'modern', 'rustic', 'luxury') if space allows.",
+    "type": "optional"
+  },
+  {
+    "priority": "Foundational",
+    "reason": "Maintains a consistent and professional tone across all captions.",
+    "rule": "Capitalize only the first word of the title. All other words must be lowercase, even after dashes or colons, unless a proper noun.",
+    "type": "positive"
+  },
+  {
+    "priority": "foundational",
+    "reason": "Keeps tone professional and avoids unnecessary embellishments.",
+    "rule": "Do not use all caps.",
+    "type": "negative"
+  },
+  {
+    "priority": "critical",
+    "reason": "Ensures universal readability across cultures and platforms.",
+    "rule": "Do not include emojis in the description.",
+    "type": "negative"
+  },
+  {
+    "priority": "critical",
+    "reason": "Prevents confusion and maintains a professional standard.",
+    "rule": "Do not use abbreviations.",
+    "type": "negative"
+  },
+  {
+    "priority": "recommended",
+    "reason": "Avoids generic and unhelpful phrasing.",
+    "rule": "Avoid filler adjectives like 'beautiful', 'nice', or 'amazing'.",
+    "type": "negative"
+  },
+  {
+    "priority": "recommended",
+    "reason": "Strengthens the impact of captions with concrete and specific wording.",
+    "rule": "Replace generic adjectives with concrete details (e.g., 'Historic Victorian Loft').",
+    "type": "positive"
+  },
+  {
+    "priority": "foundational",
+    "reason": "Protects trustworthiness and ensures compliance with listing accuracy.",
+    "rule": "Ensure all claims are accurate.",
+    "type": "positive"
+  },
+  {
+    "priority": "recommended",
+    "reason": "Adds an emotional or experiential layer that can appeal to target guests.",
+    "rule": "Optionally include one experiential or emotional term (e.g., 'Romantic', 'Family-Friendly').",
+    "type": "optional"
+  }
+]
