@@ -7,6 +7,7 @@ import streamlit as st
 from PIL import Image
 import pandas as pd
 from dotenv import load_dotenv
+from openai import OpenAI
 
 # ─────────────────────────────────────────────────────────────────────────────
 # Streamlit App Page Title
@@ -20,6 +21,8 @@ try:
     import streamlit as st
     if "OPENAI_API_KEY" in st.secrets:
         os.environ["OPENAI_API_KEY"] = st.secrets["OPENAI_API_KEY"]
+        openai = OpenAI(api_key=st.secrets["OPENAI_API_KEY"])
+    
 except ImportError:
     pass  # Not in Streamlit
 
